@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "cv": "node scripts/generate-cv.mjs",
-    "build": "npm run cv && tsc --noEmit && vite build && node scripts/generate-seo.mjs",
+    "build": "tsc --noEmit && vite build && node scripts/generate-seo.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"

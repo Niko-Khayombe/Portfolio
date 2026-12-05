@@ -187,8 +187,13 @@
       "details": "PesaPlan AI is a full-stack, Kenya-first money management app (KES by default). It is designed around one idea: when income arrives, the app works out how to allocate it across obligations, budgets, savings and debt, and explains the result in plain language. The project is built in nine planned phases as a React and NestJS monorepo.",
       "highlights": [],
       "repo": "https://github.com/Niko-Khayombe/pesaplan-ai",
-      "demo": "",
-      "screenshots": [],
+      "demo": "https://pesaplan-ai.vercel.app",
+      "screenshots": [
+        {
+          "src": "/images/projects/pesaplan-ai.png",
+          "alt": "PesaPlan AI project screenshot"
+        }
+      ],
       "featured": true,
       "problem": "Income arrives in lumps, but money has many competing claims: rent, debts, savings, daily spending. Fixed percentage rules such as 50/30/20 ignore real obligations, and people with irregular income have no reliable way to plan. PesaPlan AI aims to make allocation decisions transparent and repeatable.",
       "inProgress": [
@@ -244,8 +249,13 @@
         "An AI business assistant that answers questions from the business's own data, and reports clearly when it is not configured."
       ],
       "repo": "https://github.com/Niko-Khayombe/BizManager",
-      "demo": "",
-      "screenshots": [],
+      "demo": "https://bizmanager-frontend-d3mm.onrender.com",
+      "screenshots": [
+        {
+          "src": "/images/projects/bizmanager.png",
+          "alt": "BizManager project screenshot"
+        }
+      ],
       "featured": true,
       "problem": "Small businesses often run sales, stock, purchases and expenses across notebooks and spreadsheets, which makes it hard to see what is in stock, who owes what and how the business is performing. BizManager brings these into one system, and is built so a single installation can serve many separate businesses without their data mixing.",
       "inProgress": [],
@@ -263,7 +273,7 @@
       "slug": "jakababa-auto-garage",
       "name": "Jakababa Auto Garage",
       "category": "Automotive Business Website",
-      "status": "Portfolio project",
+      "status": "In development",
       "tags": [
         "Full-Stack",
         "Frontend",
@@ -293,8 +303,13 @@
         "Jest unit tests for authentication, the chat fallback and appointment handling."
       ],
       "repo": "https://github.com/Niko-Khayombe/Jakababa-Auto-Garage",
-      "demo": "",
-      "screenshots": [],
+      "demo": "https://jakababa-auto-garage.vercel.app",
+      "screenshots": [
+        {
+          "src": "/images/projects/jakababa-auto-garage.png",
+          "alt": "Jakababa Auto Garage project screenshot"
+        }
+      ],
       "featured": true,
       "problem": "A garage needs more than a brochure site: customers want to see the services, ask questions and request an appointment quickly, and staff need one place to manage those requests. This project explores that need for a fictional garage.",
       "inProgress": [],
@@ -311,7 +326,7 @@
       "slug": "kwamadhe",
       "name": "KwaMadhe Food Ordering",
       "category": "Web Application",
-      "status": "Completed build",
+      "status": "In development",
       "tags": [
         "Full-Stack",
         "Frontend",
@@ -335,46 +350,21 @@
         "Order tracking, reviews and favorites.",
         "Admin dashboard."
       ],
-      "repo": "",
-      "demo": "",
-      "screenshots": [],
-      "featured": false
-    },
-    {
-      "slug": "social-media-dashboard",
-      "name": "Social Media Dashboard",
-      "category": "Dashboard Application",
-      "status": "Concept",
-      "tags": [
-        "Full-Stack",
-        "Frontend",
-        "Backend"
+      "repo": "https://github.com/Niko-Khayombe/Kwamadhe",
+      "demo": "https://kwamadhe.vercel.app",
+      "screenshots": [
+        {
+          "src": "/images/projects/kwamadhe-food-ordering.png",
+          "alt": "KwaMadhe Food Ordering project screenshot"
+        }
       ],
-      "stack": [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "NestJS",
-        "Prisma",
-        "PostgreSQL"
-      ],
-      "summary": "A dashboard concept for organizing and monitoring social media-related information.",
-      "details": "A dashboard concept covering accounts, posts and analytics views. It can run against a mock API for demos.",
-      "highlights": [
-        "Analytics cards and charts.",
-        "Account and post management.",
-        "Mock API for running without a database."
-      ],
-      "repo": "",
-      "demo": "",
-      "screenshots": [],
       "featured": false
     },
     {
       "slug": "blog-website",
       "name": "Blog Website",
       "category": "Web Development",
-      "status": "Completed",
+      "status": "In development",
       "tags": [
         "Frontend"
       ],
@@ -386,9 +376,14 @@
       "summary": "A web-based blogging platform demonstrating frontend development and website design capabilities.",
       "details": "A frontend-focused project showing layout, typography and responsive design.",
       "highlights": [],
-      "repo": "",
-      "demo": "",
-      "screenshots": [],
+      "repo": "https://github.com/Niko-Khayombe/blogSite",
+      "demo": "https://blog-site-nu-brown.vercel.app",
+      "screenshots": [
+        {
+          "src": "/images/projects/blog-website.png",
+          "alt": "Blog Website project screenshot"
+        }
+      ],
       "featured": false
     },
     {
@@ -407,9 +402,85 @@
       "summary": "A responsive landing page demonstrating modern web design and frontend development skills.",
       "details": "Built to practise responsive layout and clean page structure.",
       "highlights": [],
-      "repo": "",
-      "demo": "",
-      "screenshots": [],
+      "repo": "https://github.com/Niko-Khayombe/Landing-Page",
+      "demo": "https://landing-page-rho-beige-19.vercel.app",
+      "screenshots": [
+        {
+          "src": "/images/projects/personal-landing-page.png",
+          "alt": "Personal Landing Page project screenshot"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "slug": "weather-app",
+      "name": "Weather App",
+      "category": "Frontend Development",
+      "status": "Completed",
+      "tags": [
+        "Frontend"
+      ],
+      "stack": [
+        "React 19",
+        "JavaScript",
+        "CSS3",
+        "Fetch API",
+        "OpenWeatherMap API",
+        "Create React App"
+      ],
+      "summary": "A responsive weather application that lets users search for cities and view real-time weather conditions.",
+      "details": "A React single-page application powered by the OpenWeatherMap API. It displays current temperature, humidity, wind speed and weather conditions, with animated weather icons, loading feedback, error handling and a responsive interface.",
+      "highlights": [
+        "Search for weather information by city",
+        "Display current temperature, humidity and wind speed",
+        "Show weather conditions with animated icons",
+        "Handle invalid city names and network errors",
+        "Provide loading feedback and keyboard search support",
+        "Responsive layout with smooth visual animations"
+      ],
+      "repo": "https://github.com/Niko-Khayombe/Weather-app",
+      "demo": "https://weather-app-beta-snowy-24.vercel.app",
+      "screenshots": [
+        {
+          "src": "/images/projects/weather-app.png",
+          "alt": "Weather App project screenshot"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "slug": "niktro-ecommerce",
+      "name": "NikTro Ecommerce",
+      "category": "Frontend Development",
+      "status": "In development",
+      "tags": [
+        "Frontend"
+      ],
+      "stack": [
+        "React 18",
+        "JavaScript",
+        "React Router",
+        "Tailwind CSS",
+        "CSS3",
+        "HTML5",
+        "Lucide React"
+      ],
+      "summary": "A React-based ecommerce frontend project built with reusable interface components and client-side routing.",
+      "details": "A frontend ecommerce project using React 18 and React Router. The client uses Tailwind CSS for styling and Lucide React for interface icons. Further functionality is not described here because the available repository metadata does not confirm it.",
+      "highlights": [
+        "React-based ecommerce frontend",
+        "Client-side navigation with React Router",
+        "Tailwind CSS styling",
+        "Lucide React interface icons"
+      ],
+      "repo": "https://github.com/Niko-Khayombe/NikTro-ecommerce",
+      "demo": "https://nik-tro-ecommerce.vercel.app",
+      "screenshots": [
+        {
+          "src": "/images/projects/niktro-ecommerce.png",
+          "alt": "NikTro Ecommerce project screenshot"
+        }
+      ],
       "featured": false
     }
   ],
