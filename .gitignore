@@ -10,3 +10,6 @@ dist
 *.bak
 *.old
 *~
+.env
+.env.*
+!.env.example

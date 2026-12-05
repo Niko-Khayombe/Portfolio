@@ -13,7 +13,7 @@ const contactLimiter =
         redis: new Redis({ url: redisUrl, token: redisToken }),
         limiter: Ratelimit.slidingWindow(5, "15 m"),
         prefix: "portfolio:contact",
-        timeout: 8000,
+        timeout: 15000,
       })
     : null;
 
