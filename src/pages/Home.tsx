@@ -1,5 +1,5 @@
-import { useEffect, useState, type FormEvent } from "react";
-import { Award, Briefcase, Code2, Database, Download, GraduationCap, Globe, Headset, Layers, LayoutGrid, Lightbulb, Loader2, Mail, Monitor, Phone, Puzzle, Server, Users, Workflow, Wrench, CheckCircle2, AlertCircle, ArrowRight, type LucideIcon } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Award, Briefcase, Code2, Database, Download, GraduationCap, Globe, Headset, Layers, LayoutGrid, Lightbulb, Mail, Monitor, Phone, Puzzle, Server, Users, Workflow, Wrench, ArrowRight, Copy, Check, type LucideIcon } from "lucide-react";
 import { content } from "../types";
 import ProfilePhoto from "../components/ProfilePhoto";
 import Reveal from "../components/Reveal";
@@ -179,73 +179,92 @@ function Education() {
   );
 }
 
-type Status = "idle" | "loading" | "success" | "error";
-const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
 function Contact() {
-  const [v, setV] = useState({ name: "", email: "", subject: "", message: "", website: "" });
-  const [errors, setErrors] = useState<Record<string, string>>({});
-  const [status, setStatus] = useState<Status>("idle");
-  const [msg, setMsg] = useState("");
+  const [copied, setCopied] = useState(false);
+  const [copyError, setCopyError] = useState("");
 
-  const validate = () => {
-    const e: Record<string, string> = {};
-    if (v.name.trim().length < 2) e.name = "Enter your name.";
-    if (!emailRe.test(v.email.trim())) e.email = "Enter a valid email address.";
-    if (v.subject.trim().length < 3) e.subject = "Enter a subject (at least 3 characters).";
-    if (v.message.trim().length < 10) e.message = "Write a message of at least 10 characters.";
-    return e;
-  };
-
-  async function onSubmit(ev: FormEvent) {
-    ev.preventDefault();
-    const e = validate(); setErrors(e);
-    if (Object.keys(e).length) return;
-    setStatus("loading"); setMsg("");
+  async function copyEmail() {
     try {
-      const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(v) });
-      const data = (await res.json().catch(() => ({}))) as { error?: string };
-      if (!res.ok) throw new Error(data.error ?? "The message could not be sent.");
-      setStatus("success"); setMsg("Message sent. I'll reply by email."); setV({ name: "", email: "", subject: "", message: "", website: "" });
-    } catch (err) {
-      setStatus("error"); setMsg(`${err instanceof Error ? err.message : "The message could not be sent."} You can email ${profile.email} directly.`);
+      await navigator.clipboard.writeText(profile.email);
+      setCopied(true);
+      setCopyError("");
+    } catch {
+      setCopied(false);
+      setCopyError("Copy isn't available in this browser. Please select the email address above.");
     }
   }
 
-  const field = (key: "name" | "email" | "subject" | "message", label: string, type = "text") => {
-    const cls = "mt-1 w-full rounded-lg border border-line bg-bg px-3 py-2.5 text-ink";
-    return (
-      <div>
-        <label htmlFor={key} className="text-sm font-medium">{label}</label>
-        {key === "message"
-          ? <textarea id={key} rows={5} value={v[key]} onChange={(e) => setV({ ...v, [key]: e.target.value })} aria-invalid={!!errors[key]} aria-describedby={errors[key] ? `${key}-e` : undefined} className={cls} />
-          : <input id={key} type={type} value={v[key]} onChange={(e) => setV({ ...v, [key]: e.target.value })} aria-invalid={!!errors[key]} aria-describedby={errors[key] ? `${key}-e` : undefined} className={cls} />}
-        {errors[key] && <p id={`${key}-e`} className="mt-1 text-sm text-[var(--bad)]">{errors[key]}</p>}
-      </div>
-    );
-  };
+  const item = "flex items-center gap-3 text-muted transition-colors hover:text-ink";
 
-  const item = "flex items-center gap-3 text-muted hover:text-ink";
   return (
-    <Section id="contact" title="Contact me" intro="Have a project, a role or a question? Send a message and I'll reply by email.">
+    <Section
+      id="contact"
+      title="Contact me"
+      intro="Have a project, a job opportunity or a question? I'd be happy to hear from you. Send me an email and I'll get back to you."
+    >
       <div className="grid gap-10 md:grid-cols-[1fr_1.4fr]">
         <ul className="space-y-4">
-          <li><a className={item} href={`mailto:${profile.email}`}><Mail size={18} className="text-accent" />{profile.email}</a></li>
-          <li><a className={item} href={`tel:${profile.phone}`}><Phone size={18} className="text-accent" />{profile.phone}</a></li>
-          <li><a className={item} href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={18} className="text-accent" />LinkedIn</a></li>
-          <li><a className={item} href={profile.github} target="_blank" rel="noreferrer"><Github size={18} className="text-accent" />GitHub</a></li>
+          <li>
+            <a className={item} href={`mailto:${profile.email}`}>
+              <Mail size={18} className="text-accent" />
+              {profile.email}
+            </a>
+          </li>
+          <li>
+            <a className={item} href={`tel:${profile.phone}`}>
+              <Phone size={18} className="text-accent" />
+              {profile.phone}
+            </a>
+          </li>
+          <li>
+            <a className={item} href={profile.linkedin} target="_blank" rel="noreferrer">
+              <Linkedin size={18} className="text-accent" />
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a className={item} href={profile.github} target="_blank" rel="noreferrer">
+              <Github size={18} className="text-accent" />
+              GitHub
+            </a>
+          </li>
         </ul>
-        <form onSubmit={onSubmit} noValidate className="space-y-4 rounded-2xl border border-line bg-surface p-6">
-          {field("name", "Name")}{field("email", "Email", "email")}{field("subject", "Subject")}{field("message", "Message")}
-          <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={v.website} onChange={(e) => setV({ ...v, website: e.target.value })} className="absolute -left-[9999px]" />
-          <button type="submit" disabled={status === "loading"} className={`${btn} bg-accent text-onaccent disabled:opacity-60`}>
-            {status === "loading" ? <><Loader2 size={16} className="animate-spin" /> Sending</> : "Send message"}
-          </button>
-          <div role="status" aria-live="polite">
-            {status === "success" && <p className="flex items-center gap-2 text-[var(--ok)]"><CheckCircle2 size={16} />{msg}</p>}
-            {status === "error" && <p className="flex items-start gap-2 text-[var(--bad)]"><AlertCircle size={16} className="mt-1 shrink-0" />{msg}</p>}
+
+        <div className="rounded-2xl border border-line bg-surface p-6 md:p-8">
+          <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent">
+            <Mail size={24} />
           </div>
-        </form>
+
+          <h3 className="text-xl font-semibold">Let's start a conversation</h3>
+          <p className="mt-2 text-sm leading-6 text-muted">
+            Whether you're a recruiter, a potential client or someone with an interesting idea,
+            feel free to reach out directly by email.
+          </p>
+
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a
+              href={`mailto:${profile.email}?subject=${encodeURIComponent("Portfolio enquiry")}`}
+              className={`${btn} bg-accent text-onaccent`}
+            >
+              <Mail size={16} />
+              Email me
+              <ArrowRight size={16} />
+            </a>
+
+            <button
+              type="button"
+              onClick={copyEmail}
+              className={`${btn} border border-line bg-bg text-ink`}
+            >
+              {copied ? <Check size={16} /> : <Copy size={16} />}
+              {copied ? "Copied" : "Copy email"}
+            </button>
+          </div>
+
+          <p className="mt-4 text-xs text-muted" role="status" aria-live="polite">
+            {copyError || (copied ? "Email address copied to your clipboard." : "I look forward to hearing from you.")}
+          </p>
+        </div>
       </div>
     </Section>
   );
