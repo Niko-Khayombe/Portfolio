@@ -1,0 +1,482 @@
+{
+  "profile": {
+    "name": "Edwin Khayombe",
+    "title": "Full-Stack Developer | ICT Professional",
+    "location": "Nairobi, Kenya",
+    "email": "edwinkhayombe44@gmail.com",
+    "phone": "+254757080794",
+    "github": "https://github.com/Niko-Khayombe",
+    "linkedin": "https://www.linkedin.com/in/edwin-khayombe",
+    "roles": [
+      "Full-Stack Developer",
+      "ICT Professional",
+      "Software Developer",
+      "Problem Solver"
+    ],
+    "headline": "Building Digital Solutions Through Code and Creativity.",
+    "intro": "I build full-stack applications with React, NestJS and PostgreSQL, and I bring hands-on ICT and technical support experience to every project. I'm open to employment and freelance work.",
+    "bio": [
+      "My background is in Information and Communication Technology. I have worked with frontend and backend development, database management, networking, computer hardware, software installation and technical support.",
+      "I like turning an idea into a working product and solving real problems with technology. Most of my projects are full-stack builds with React, NestJS, PostgreSQL and Prisma, developed in small, testable stages.",
+      "I keep learning by building. Each project is a chance to improve my code quality, my architecture decisions and my documentation."
+    ],
+    "interests": [
+      "Full-stack web applications",
+      "REST API design",
+      "Database design",
+      "Business and finance software",
+      "Technical support and networking"
+    ],
+    "philosophy": "Build in small stages, test each one, and never present planned work as finished.",
+    "photo": {
+      "src": "",
+      "alt": "Portrait of Edwin Khayombe"
+    },
+    "subline": "Full-stack web and business applications, from the database to the interface."
+  },
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "icon": "layout",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React",
+        "Responsive Web Design",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Backend Development",
+      "icon": "server",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "REST API development",
+        "Authentication and authorization"
+      ]
+    },
+    {
+      "category": "Database Management",
+      "icon": "database",
+      "items": [
+        "PostgreSQL",
+        "SQL",
+        "Prisma ORM",
+        "Database design and management"
+      ]
+    },
+    {
+      "category": "Development Tools",
+      "icon": "wrench",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Docker",
+        "Linux",
+        "npm"
+      ]
+    },
+    {
+      "category": "ICT and Technical Support",
+      "icon": "monitor",
+      "items": [
+        "Computer hardware and maintenance",
+        "Software installation and troubleshooting",
+        "Networking",
+        "Wi-Fi installation",
+        "Microsoft Office applications",
+        "Microsoft Excel",
+        "Data entry and data formatting"
+      ]
+    },
+    {
+      "category": "Other Professional Skills",
+      "icon": "users",
+      "items": [
+        "Communication",
+        "Customer service",
+        "Problem-solving",
+        "Team collaboration",
+        "Technical documentation"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Credit Recovery Officer",
+      "org": "Beyond BeanCounters",
+      "period": "September–October 2026",
+      "points": [
+        "Customer communication and payment follow-ups.",
+        "Handling customer concerns professionally.",
+        "Maintaining accurate records.",
+        "Following established company procedures.",
+        "Negotiation and problem-solving."
+      ]
+    },
+    {
+      "role": "ICT Industrial Attachment",
+      "org": "PaulTech Cyber, Nairobi",
+      "period": "January–March 2025",
+      "points": [
+        "ICT-related technical support.",
+        "Customer interaction and communication.",
+        "Computer-related services.",
+        "Software and technical assistance."
+      ]
+    },
+    {
+      "role": "Water Refill Attendant",
+      "org": "Lifespring",
+      "period": "May–August 2023",
+      "points": [
+        "Served customers directly and handled refills responsibly.",
+        "Delivered reliable day-to-day service."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Chuka Technical and Vocational College",
+      "detail": "Diploma in Information and Communication Technology (ICT). Studies completed; graduation not yet confirmed.",
+      "period": ""
+    },
+    {
+      "school": "St Augustine's Kandege Secondary School",
+      "detail": "Secondary education",
+      "period": "2019–2022"
+    },
+    {
+      "school": "St John's Primary School",
+      "detail": "Primary education",
+      "period": "2011–2018"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/certificate/niko_edu/responsive-web-design"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "pesaplan-ai",
+      "name": "PesaPlan AI",
+      "category": "AI-Powered Financial Management System",
+      "status": "In development",
+      "tags": [
+        "Full-Stack",
+        "Backend",
+        "Business Applications"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma",
+        "JWT authentication",
+        "AI integration"
+      ],
+      "summary": "A personal finance platform that decides where each shilling of your income should go, using a deterministic allocation engine instead of fixed percentage rules.",
+      "details": "PesaPlan AI is a full-stack, Kenya-first money management app (KES by default). It is designed around one idea: when income arrives, the app works out how to allocate it across obligations, budgets, savings and debt, and explains the result in plain language. The project is built in nine planned phases as a React and NestJS monorepo.",
+      "highlights": [],
+      "repo": "https://github.com/Niko-Khayombe/pesaplan-ai",
+      "demo": "",
+      "screenshots": [],
+      "featured": true,
+      "problem": "Income arrives in lumps, but money has many competing claims: rent, debts, savings, daily spending. Fixed percentage rules such as 50/30/20 ignore real obligations, and people with irregular income have no reliable way to plan. PesaPlan AI aims to make allocation decisions transparent and repeatable.",
+      "inProgress": [
+        "Income management and the smart income allocation engine.",
+        "Obligations, budgets and expense tracking.",
+        "Savings and debt planning.",
+        "AI-written explanations of allocation results.",
+        "Financial insights and an overview dashboard."
+      ],
+      "architecture": [
+        "Deterministic allocation engine: the same inputs always give the same plan, so results can be tested and audited.",
+        "Money is stored as integer minor units, which avoids floating-point rounding errors.",
+        "AI is used only to explain results, never to calculate them, and the app works without an AI key through a clearly labelled fallback.",
+        "Authentication with JWT access tokens and refresh-token rotation.",
+        "NestJS API with Prisma and PostgreSQL, documented with Swagger.",
+        "React, TypeScript and Vite client with TanStack Query, React Hook Form, Zod and Recharts.",
+        "Planned deployment: client on Vercel, API on Render, Docker Compose for the local database."
+      ]
+    },
+    {
+      "slug": "bizmanager",
+      "name": "BizManager",
+      "category": "Business Management System",
+      "status": "In development",
+      "tags": [
+        "Full-Stack",
+        "Backend",
+        "Business Applications"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma",
+        "Docker",
+        "JWT authentication",
+        "Vitest"
+      ],
+      "summary": "A multi-business management platform for small and medium businesses, covering sales, stock, purchasing, invoicing and reporting, with role-based access per business.",
+      "details": "BizManager is a full-stack app in which one user can belong to several businesses, and each business has its own roles, permissions, customers, products and records. A React client talks to a NestJS REST API backed by PostgreSQL through Prisma. It is developed in small, testable stages and is not presented as production-ready until security reviews and wider testing are done.",
+      "highlights": [
+        "Registration, login and email-based password recovery, with bcrypt-hashed passwords and JWT access tokens.",
+        "Multi-business accounts: users join businesses through memberships, with roles defined per business.",
+        "Role-based access control with more than 40 permission keys (for example invoices.issue and inventory.adjust), enforced by a guard on each route.",
+        "Member and role management for each business.",
+        "Customers, suppliers, products and categories with full create, read, update and delete.",
+        "Inventory with stock locations, receipts, issues, adjustments, transfers, low-stock reporting and a movement history.",
+        "Quotes, sales and invoices, including issuing, cancelling and recording payments against invoices.",
+        "Purchase orders, expenses and expense categories.",
+        "Dashboard, financial reports and audit logs.",
+        "An AI business assistant that answers questions from the business's own data, and reports clearly when it is not configured."
+      ],
+      "repo": "https://github.com/Niko-Khayombe/BizManager",
+      "demo": "",
+      "screenshots": [],
+      "featured": true,
+      "problem": "Small businesses often run sales, stock, purchases and expenses across notebooks and spreadsheets, which makes it hard to see what is in stock, who owes what and how the business is performing. BizManager brings these into one system, and is built so a single installation can serve many separate businesses without their data mixing.",
+      "inProgress": [],
+      "architecture": [
+        "Tenant isolation in the schema: business-owned tables carry a businessId, with composite unique constraints such as (businessId, id) and per-business SKUs and role keys, so records and roles cannot cross businesses.",
+        "A membership guard first confirms the user belongs to the business, then a permissions guard checks the specific permission for the route.",
+        "Permissions are stored per role (role_permissions), so each business can define its own access levels.",
+        "Modular NestJS server with separate auth, business, AI, health and Prisma modules, and validated DTOs.",
+        "Prisma 6 schema with migrations on PostgreSQL, run in Docker for local development.",
+        "Strict TypeScript, ESM modules and a Vitest test suite covering auth, permissions, business services, the AI assistant and health checks.",
+        "Password reset gives the same response whether or not an account exists, and requires HTTPS reset links outside local development."
+      ]
+    },
+    {
+      "slug": "jakababa-auto-garage",
+      "name": "Jakababa Auto Garage",
+      "category": "Automotive Business Website",
+      "status": "Portfolio project",
+      "tags": [
+        "Full-Stack",
+        "Frontend",
+        "Backend",
+        "Business Applications"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "NestJS",
+        "PostgreSQL",
+        "Prisma",
+        "JWT authentication",
+        "Swagger"
+      ],
+      "summary": "A full-stack website and admin platform for a fictional Nairobi garage specializing in spray painting, body works and related automotive services.",
+      "details": "Jakababa Auto Garage is a portfolio project, not a real operating business. It combines a public website that presents the garage's services with a protected admin dashboard and a NestJS API, to show business-oriented design together with real backend functionality.",
+      "highlights": [
+        "Public website with Home, About, Services, Gallery and Contact pages.",
+        "Appointment requests and customer enquiries, plus WhatsApp contact.",
+        "Admin dashboard for managing appointments, enquiries, services, gallery items and business settings.",
+        "Secure admin authentication with bcrypt-hashed passwords, JWT and a password reset flow.",
+        "AI customer assistant that falls back to rules-based replies when no AI key is set or the AI call fails.",
+        "Swagger API documentation, request rate limiting and Helmet security headers.",
+        "Routes split into lazy-loaded chunks for faster page loads.",
+        "Jest unit tests for authentication, the chat fallback and appointment handling."
+      ],
+      "repo": "https://github.com/Niko-Khayombe/Jakababa-Auto-Garage",
+      "demo": "",
+      "screenshots": [],
+      "featured": true,
+      "problem": "A garage needs more than a brochure site: customers want to see the services, ask questions and request an appointment quickly, and staff need one place to manage those requests. This project explores that need for a fictional garage.",
+      "inProgress": [],
+      "architecture": [
+        "Services, gallery items and business details are managed from the admin dashboard and stored in the database, so content is not hard-coded in the pages.",
+        "NestJS modules per domain: appointments, enquiries, services, gallery, settings, dashboard, chat and auth.",
+        "Prisma with PostgreSQL and versioned migrations; Docker Compose runs the local database.",
+        "React, TypeScript and Vite client using React Router, React Hook Form and Zod for form validation.",
+        "The chat assistant is designed to degrade gracefully: it uses an AI model through the backend when configured and rule-based replies otherwise.",
+        "Honest presentation: gallery images marked as illustrative are reference images, and an appointment form submission is a request, not a confirmed booking."
+      ]
+    },
+    {
+      "slug": "kwamadhe",
+      "name": "KwaMadhe Food Ordering",
+      "category": "Web Application",
+      "status": "Completed build",
+      "tags": [
+        "Full-Stack",
+        "Frontend",
+        "Backend",
+        "Business Applications"
+      ],
+      "stack": [
+        "React",
+        "Vite",
+        "NestJS",
+        "Prisma",
+        "PostgreSQL",
+        "JWT"
+      ],
+      "summary": "A food-delivery platform that lets customers explore food options and order online.",
+      "details": "KwaMadhe was built phase by phase with a React client and a NestJS server.",
+      "highlights": [
+        "Authentication and user accounts.",
+        "Restaurants, categories and foods with search, filter and sort.",
+        "Shopping cart, checkout and orders.",
+        "Order tracking, reviews and favorites.",
+        "Admin dashboard."
+      ],
+      "repo": "",
+      "demo": "",
+      "screenshots": [],
+      "featured": false
+    },
+    {
+      "slug": "social-media-dashboard",
+      "name": "Social Media Dashboard",
+      "category": "Dashboard Application",
+      "status": "Concept",
+      "tags": [
+        "Full-Stack",
+        "Frontend",
+        "Backend"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "NestJS",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "summary": "A dashboard concept for organizing and monitoring social media-related information.",
+      "details": "A dashboard concept covering accounts, posts and analytics views. It can run against a mock API for demos.",
+      "highlights": [
+        "Analytics cards and charts.",
+        "Account and post management.",
+        "Mock API for running without a database."
+      ],
+      "repo": "",
+      "demo": "",
+      "screenshots": [],
+      "featured": false
+    },
+    {
+      "slug": "blog-website",
+      "name": "Blog Website",
+      "category": "Web Development",
+      "status": "Completed",
+      "tags": [
+        "Frontend"
+      ],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "summary": "A web-based blogging platform demonstrating frontend development and website design capabilities.",
+      "details": "A frontend-focused project showing layout, typography and responsive design.",
+      "highlights": [],
+      "repo": "",
+      "demo": "",
+      "screenshots": [],
+      "featured": false
+    },
+    {
+      "slug": "personal-landing-page",
+      "name": "Personal Landing Page",
+      "category": "Frontend Development",
+      "status": "Completed",
+      "tags": [
+        "Frontend"
+      ],
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Responsive Design"
+      ],
+      "summary": "A responsive landing page demonstrating modern web design and frontend development skills.",
+      "details": "Built to practise responsive layout and clean page structure.",
+      "highlights": [],
+      "repo": "",
+      "demo": "",
+      "screenshots": [],
+      "featured": false
+    }
+  ],
+  "offerings": [
+    {
+      "id": "employers",
+      "title": "For employers and recruiters",
+      "intro": "What I can bring to your team.",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "Full-stack development",
+          "text": "React and TypeScript interfaces connected to NestJS services, built end to end."
+        },
+        {
+          "icon": "server",
+          "title": "Backend and API development",
+          "text": "REST APIs with authentication, validation and role-based access."
+        },
+        {
+          "icon": "database",
+          "title": "Database design and management",
+          "text": "PostgreSQL schemas and Prisma models designed around real business data."
+        },
+        {
+          "icon": "puzzle",
+          "title": "Software engineering and problem-solving",
+          "text": "Projects built in small, tested stages with clear documentation."
+        },
+        {
+          "icon": "headset",
+          "title": "ICT and technical support",
+          "text": "Hands-on experience with hardware, software installation, networking and customer support."
+        }
+      ]
+    },
+    {
+      "id": "clients",
+      "title": "For freelance clients",
+      "intro": "What I can build for your business.",
+      "items": [
+        {
+          "icon": "globe",
+          "title": "Website development",
+          "text": "Fast, responsive websites that present your business clearly on any device."
+        },
+        {
+          "icon": "briefcase",
+          "title": "Business application development",
+          "text": "Web apps for managing business information and day-to-day operations."
+        },
+        {
+          "icon": "code",
+          "title": "Custom software solutions",
+          "text": "Software shaped around how your business actually works."
+        },
+        {
+          "icon": "workflow",
+          "title": "Business process digitization",
+          "text": "Moving paper and spreadsheet routines into simple, reliable web tools."
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Practical technology solutions",
+          "text": "Sensible tools and setups that solve the problem at hand, including networking and Wi-Fi."
+        }
+      ]
+    }
+  ]
+}
